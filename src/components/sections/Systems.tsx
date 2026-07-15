@@ -29,8 +29,8 @@ const projects = [
     id: "hospital",
     title: "Hospital Agentic AI",
     category: "Reinforcement Learning",
-    description: "Discrete-event hospital simulation using PPO Reinforcement Learning agents for admission control, ICU allocation, and queue management. Achieved a 34% reduction in patient wait times and a 22% improvement in ICU utilization compared to baseline.",
-    stack: ["Python", "SimPy", "Pandas", "RLlib"],
+    description: "Discrete-event hospital simulation using a PPO reinforcement learning agent for admission control, ICU allocation, and queue management. Built an event-driven synchronization bridge between SimPy and a Gymnasium RL loop for real-time decision-making, with a modular multi-agent architecture integrated into a FastAPI/Next.js dashboard for live monitoring.",
+    stack: ["Python", "SimPy", "Gymnasium", "PyTorch", "FastAPI"],
     icon: Network,
     accent: "from-[#ff5e00]",
     link: "https://github.com/ManiPragnesh/Hospital-Agentic-AI"
@@ -47,10 +47,10 @@ const projects = [
   },
   {
     id: "emotion",
-    title: "Multimodal Emotion AI",
+    title: "Explainable Multimodal Emotion AI",
     category: "Deep Learning",
-    description: "Transfer learning system fine-tuning EfficientNet-B0 (facial) and Wav2Vec 2.0 (speech) for emotion recognition across 7 classes on the RAVDESS dataset. Achieved 87.5% validation accuracy. GPU-accelerated training reduced training time by 65%.",
-    stack: ["PyTorch", "TensorFlow", "OpenCV", "Librosa"],
+    description: "Multimodal emotion recognition system fine-tuning EfficientNet-based CNN (visual) and a CNN-BiLSTM pipeline with MFCC features (audio), combined through a reliability-aware calibrated fusion layer. GPU-accelerated training pipeline built on the RAVDESS dataset across 7 emotion classes.",
+    stack: ["PyTorch", "OpenCV", "Librosa", "CUDA"],
     icon: Smile,
     accent: "from-[#ff5e00]",
     link: "https://github.com/ManiPragnesh/Multimodal-Emotion-AI"
@@ -66,13 +66,23 @@ const projects = [
     link: "https://github.com/ManiPragnesh/AI-Medical-Diagnosis"
   },
   {
+    id: "churn",
+    title: "Customer Churn Prediction & Revenue Risk Analytics",
+    category: "Data Analytics / Machine Learning",
+    description: "Customer-adaptive churn detection platform using a recency-to-median-purchase-interval ratio instead of a fixed inactivity window. Built customer-level behavioral and RFM features with a snapshot-date methodology to prevent temporal leakage, then applied SQL-based cohort and revenue-at-risk segmentation to prioritize high-value at-risk customers.",
+    stack: ["Python", "Pandas", "Scikit-learn", "SQL"],
+    icon: Database,
+    accent: "from-[#ff5e00]",
+    link: "#"
+  },
+  {
     id: "panchayat",
     title: "Smart Panchayat",
     category: "Web App / DB",
     description: "Digitized Panchayat services web platform managing 5 core citizen record types with a secure MySQL backend. Achieved a 45% reduction in administrative processing time.",
     stack: ["Python", "JavaScript", "MySQL", "HTML/CSS"],
     icon: Database,
-    accent: "from-[#ff5e00]",
+    accent: "from-[#00f0ff]",
     link: "https://github.com/ManiPragnesh/Smart-Panchayat"
   }
 ];

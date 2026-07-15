@@ -114,9 +114,13 @@ export function Profile() {
             
             <div className="space-y-6">
               {[
-                { category: "Proficient", skills: "Python, SQL, Pandas, NumPy, Scikit-learn, Git, Matplotlib" },
-                { category: "Familiar", skills: "FastAPI, Flask, MongoDB, MySQL, Docker, Tableau, TensorFlow, PyTorch" },
-                { category: "Exposure", skills: "GCP, Django, Java, C++, Vercel" },
+                { category: "Programming Languages", skills: "Python, SQL, C" },
+                { category: "Data Analytics", skills: "Pandas, NumPy, Exploratory Data Analysis, Feature Engineering, Statistical Analysis, Matplotlib" },
+                { category: "Data Visualization & Tools", skills: "Tableau, Excel, Jupyter Notebook" },
+                { category: "Machine Learning & AI", skills: "Scikit-learn, PyTorch, TensorFlow, Reinforcement Learning (PPO, Gymnasium), Predictive Modeling, Model Evaluation" },
+                { category: "Backend & Databases", skills: "FastAPI, Flask, REST APIs, PostgreSQL, MySQL, MongoDB" },
+                { category: "Cloud & Developer Tools", skills: "GCP, Docker, Git, GitHub" },
+                { category: "Core Computer Science", skills: "Data Structures & Algorithms, OOPs, DBMS, Computer Networks, Operating Systems" },
               ].map((area, i) => (
                 <div key={i}>
                   <h5 className="text-sm font-mono text-[#00f0ff] uppercase tracking-wider mb-2">{area.category}</h5>
@@ -126,7 +130,7 @@ export function Profile() {
             </div>
 
             <div className="mt-12 pt-8 border-t border-white/10">
-              <Button variant="primary" href="https://drive.google.com/file/d/1ChQvYTEZeXedW0lU-fh1SwcxARQ72IPR/view?usp=sharing" className="w-full flex items-center justify-center gap-2">
+              <Button variant="primary" href="https://drive.google.com/file/d/1DBcnQTT5h3e31iwJxE3XElDtoR8x4VpA/view?usp=sharing" className="w-full flex items-center justify-center gap-2">
                 <Download className="w-4 h-4" /> Download Resume (PDF)
               </Button>
             </div>
